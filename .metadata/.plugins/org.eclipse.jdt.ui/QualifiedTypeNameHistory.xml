@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<qualifiedTypeNameHistroy>
-    <fullyQualifiedTypeName name="br.edu.atitus.product_service.clients.CurrencyClient"/>
-    <fullyQualifiedTypeName name="org.springframework.stereotype.Component"/>
-    <fullyQualifiedTypeName name="java.lang.Override"/>
-    <fullyQualifiedTypeName name="br.edu.atitus.product_service.clients.CurrencyResponse"/>
-    <fullyQualifiedTypeName name="br.edu.atitus.product_service.clients.CurrencyFallback"/>
-    <fullyQualifiedTypeName name="org.springframework.cache.annotation.EnableCaching"/>
-</qualifiedTypeNameHistroy>

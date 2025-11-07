@@ -14,6 +14,8 @@ public class CurrencyResponse {
 	
 	private String enviroment;
 
+	
+	
 	public Long getId() {
 		return id;
 	}
@@ -62,6 +64,4 @@ public class CurrencyResponse {
 		this.enviroment = enviroment;
 	}
 	
-	
-
 }
